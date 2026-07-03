@@ -1,0 +1,16 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
+SQLAlchemy>=2.0.0
+python-dotenv>=1.0.0
+passlib[bcrypt]>=1.7.4
+pyjwt>=2.8.0
+redis>=5.0.0
+rq>=1.15.0
+crewai>=0.28.0
+requests>=2.31.0
+pandas>=2.0.0
+openpyxl>=3.1.2
+fpdf2>=2.7.0
+deepeval>=0.21.0
+email-validator>=2.0.0

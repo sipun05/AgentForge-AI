@@ -1,0 +1,29 @@
+# Web Framework & API
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
+
+# UI Dashboard
+streamlit>=1.24.0
+plotly>=5.15.0
+pandas>=2.0.0
+openpyxl>=3.1.2
+
+# Database & Config
+SQLAlchemy>=2.0.0
+python-dotenv>=1.0.0
+
+# Security & Authentication
+passlib[bcrypt]>=1.7.4
+pyjwt>=2.8.0
+
+# Agentic Orchestration
+crewai>=0.28.0
+
+# HTTP Client
+requests>=2.31.0
+
+# Stateful Agent Loops
+langgraph>=0.0.1
+langchain-core
+
